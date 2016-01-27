@@ -25,7 +25,8 @@ PREFIX psv: <http://www.wikidata.org/prop/statement/value/>
 name (_nom_), adress (_adresse_), district (_arrondissement_) and coordinate (_geoPoint_)
 
 ```
-PREFIX dsiw: <http://localhost:9091/siw/liste-des-cafes-a-un-euro-csv#> 
+PREFIX dsiw: <http://localhost:9091/siw/liste-des-cafes-a-un-euro-csv#>
+
 SELECT ?nom ?adresse ?arrondissement ?geoPoint WHERE { 
    ?resource dsiw:nom-du-cafe ?nom . 
    ?resource dsiw:adresse ?adresse . 
@@ -39,7 +40,8 @@ SELECT ?nom ?adresse ?arrondissement ?geoPoint WHERE {
 name (_nom_), adress (_adresse_), district (_arrondissement_), code (_code_) and coordinate (_geoPoint_)
 
 ```
-PREFIX dsiw: <http://localhost:9091/siw/liste-des-sites-des-hotspots-paris-wifi-csv#> 
+PREFIX dsiw: <http://localhost:9091/siw/liste-des-sites-des-hotspots-paris-wifi-csv#>
+
 SELECT ?nom ?adresse ?arrondissement ?code ?geoPoint WHERE { 
    ?resource dsiw:nom-du-site ?nom . 
    ?resource dsiw:adresse ?adresse . 
@@ -54,8 +56,9 @@ SELECT ?nom ?adresse ?arrondissement ?code ?geoPoint WHERE {
 name (_nom_), adress (_adresse_), district (_arrondissement_), opening year (_anneeOuverture_), status (_statut_) and coordinate (_geoPoint_)
 
 ```
+PREFIX dsiw: <http://localhost:9091/siw/parcsetjardinsparis2010-csv#> 
+
 SELECT ?nom ?adresse ?arrondissement ?anneeOuverture ?statut ?surface ?geoPoint WHERE {
-   PREFIX dsiw: <http://localhost:9091/siw/parcsetjardinsparis2010-csv#> 
    ?resource dsiw:nom-ev ?nom . 
    ?resource dsiw:adresse ?adresse . 
    ?resource dsiw:arrondissement ?arrondissement . 
