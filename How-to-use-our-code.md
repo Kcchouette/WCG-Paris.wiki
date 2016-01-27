@@ -1,7 +1,7 @@
 We have try to develop a code easily editable and configurable.
 
 
-* [sparql query](../SparQL-Command) are not only on this wiki. You can edit it to your own use by modifying the first line of ou project
+* [sparql query](../SparQL-Command) are not only on this wiki. You can edit it to your own use by modifying the [first line of our project](../../blob/master/js/app.js)
  * `requestWikidata` for the sparql query for the location of Paris
  * in `data`, the `sparql` line.
 
