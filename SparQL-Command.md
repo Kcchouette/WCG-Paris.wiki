@@ -20,7 +20,7 @@ PREFIX psv: <http://www.wikidata.org/prop/statement/value/>
     }
 ```
 
-## Query to return the name, adress, district and coordinate of coffee at 1€
+## Query to return the name, adress, district and coordinates of coffee at 1€
  
 name (_nom_), adress (_adresse_), district (_arrondissement_) and coordinate (_geoPoint_)
 
@@ -31,5 +31,38 @@ SELECT ?nom ?adresse ?arrondissement ?geoPoint WHERE {
    ?resource dsiw:adresse ?adresse . 
    ?resource dsiw:arrondissement ?arrondissement . 
    ?resource dsiw:geoloc ?geoPoint
+}
+```
+
+## Query to return the name, adress, district, code and coordinates of free wifi hotspot in Paris
+
+name (_nom_), adress (_adresse_), district (_arrondissement_), code (_code_) and coordinate (_geoPoint_)
+
+```
+PREFIX dsiw: <http://localhost:9091/siw/liste-des-sites-des-hotspots-paris-wifi-csv#> 
+SELECT ?nom ?adresse ?arrondissement ?code ?geoPoint WHERE { 
+   ?resource dsiw:nom-du-site ?nom . 
+   ?resource dsiw:adresse ?adresse . 
+   ?resource dsiw:arrondissement ?arrondissement .
+   ?resource dsiw:code-site ?code .   
+   ?resource dsiw:geo-point-2d ?geoPoint
+}
+```
+
+## Query to return the name, adress, district, opening year, status, surface area and coordinates of green places in Paris which are open
+
+name (_nom_), adress (_adresse_), district (_arrondissement_), opening year (_anneeOuverture_), status (_statut_) and coordinate (_geoPoint_)
+
+```
+SELECT ?nom ?adresse ?arrondissement ?anneeOuverture ?statut ?surface ?geoPoint WHERE {
+   PREFIX dsiw: <http://localhost:9091/siw/parcsetjardinsparis2010-csv#> 
+   ?resource dsiw:nom-ev ?nom . 
+   ?resource dsiw:adresse ?adresse . 
+   ?resource dsiw:arrondissement ?arrondissement . 
+   ?resource dsiw:annee-ouverture ?anneeOuverture . 
+   ?resource dsiw:statut ?statut . 
+   ?resource dsiw:surface-administrative-m2 ?surface . 
+   ?resource dsiw:geo-point ?geoPoint 
+   FILTER (?statut = "O")
 }
 ```
