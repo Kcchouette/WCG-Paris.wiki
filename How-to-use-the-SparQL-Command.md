@@ -34,4 +34,4 @@ I just have downloaded the .csv file available at:
    * fill data typing for more details; validate it
  * return on description and do
    * _(7) Data Publishing to Public RDF Store_
- * at the end, try to execute query (for example [this](SparQL-Command#query-to-return-the-name-adress-district-and-coordinate-of-coffee-at-1))
+ * at the end, try to execute query (for example [this](SparQL-Command#query-to-return-the-name-adress-district-and-coordinates-of-coffee-at-1))
