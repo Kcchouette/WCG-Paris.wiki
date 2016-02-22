@@ -28,4 +28,4 @@
 
 ## Acess Diagramm (and others)
 
-[Here](../UML-UWE#access-diagramm)
+[Here](UML-UWE#access-diagramm)
