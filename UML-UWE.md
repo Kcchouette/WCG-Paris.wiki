@@ -22,4 +22,4 @@ Sorry, somes are in french!
 
 ## Sources
 
-For all the diagramm except Presentation Diagramm, we use [argoUWE](http://uwe.pst.ifi.lmu.de/toolargoUWE.html)
+For all the diagramm except Presentation Diagramm, we use [argoUWE](http://uwe.pst.ifi.lmu.de/toolargoUWE.html).
