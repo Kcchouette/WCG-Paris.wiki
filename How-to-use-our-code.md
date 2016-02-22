@@ -9,5 +9,5 @@ The `data` var is really interesting because you can add/remove/modify all the d
 
 1. `name` is used for the request. If you change the data that we receive, change the way we build the `xmlParser` function!
 1. `sparql` is the sparql query.
-1. baseURL that indicate where to send the sparql query (to datalift in our case). We send it in **POST**
+1. `baseURL` that indicate where to send the sparql query (to datalift in our case). We send it in **POST**
 1. an `icon` and `title` from **Font Awesome**, to show sources in the _about_ tab
